@@ -1,0 +1,75 @@
+<!DOCTYPE html><!-- Define que el documento es HTML5 -->
+<html lang="es"><!-- Inicio del documento HTML y especifica que el idioma es español -->
+<head> <!-- Sección de metadatos y configuración del documento -->
+    <meta charset="UTF-8"><!-- Define la codificación de caracteres como UTF-8 para soportar acentos y caracteres especiales -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- Hace que la página sea responsive, ajustándose al tamaño de la pantalla del dispositivo -->
+    <title>Registro de Persona</title><!-- Título de la página que aparece en la pestaña del navegador -->
+<body>
+<!-- Contenido visible de la página -->
+
+<h1>Registro de Persona</h1>
+<!-- Encabezado principal que indica el título de la página -->
+
+<form>
+<!-- Inicio del formulario para registrar datos de una persona -->
+
+    <label for="nombre">Nombre:</label>
+    <!-- Etiqueta que indica al usuario que ingrese su nombre; asociada al input con id="nombre" -->
+
+    <input type="text" id="nombre" name="nombre" required>
+    <!-- Campo de texto para el nombre; obligatorio para enviar el formulario -->
+
+    <br><br>
+    <!-- Saltos de línea para separar visualmente los campos -->
+
+    <label for="apellidos">Apellidos:</label>
+    <!-- Etiqueta para que el usuario ingrese sus apellidos -->
+
+    <input type="text" id="apellidos" name="apellidos" required>
+    <!-- Campo de texto para los apellidos; obligatorio -->
+
+    <br><br>
+    <!-- Saltos de línea para separar los campos -->
+
+    <label for="edad">Edad:</label>
+    <!-- Etiqueta para ingresar la edad de la persona -->
+
+    <input type="number" id="edad" name="edad" min="1" max="120" required>
+    <!-- Campo numérico para la edad; solo permite valores entre 1 y 120; obligatorio -->
+
+    <br><br>
+    <!-- Saltos de línea para separar los campos -->
+
+    <label for="genero">Género:</label>
+    <!-- Etiqueta para seleccionar el género -->
+
+    <select id="genero" name="genero" required>
+    <!-- Menú desplegable para seleccionar el género; obligatorio -->
+
+        <option value="">Seleccione...</option>
+        <!-- Opción por defecto que indica al usuario que seleccione una opción -->
+
+        <option value="masculino">Masculino</option>
+        <!-- Opción para seleccionar masculino -->
+
+        <option value="femenino">Femenino</option>
+        <!-- Opción para seleccionar femenino -->
+
+        <option value="otro">Otro</option>
+        <!-- Opción para seleccionar otro género -->
+
+    </select>
+    <br><br>
+    <!-- Saltos de línea para separar los campos -->
+
+    <input type="submit" value="Registrar Persona">
+    <!-- Botón para enviar los datos del formulario -->
+
+</form>
+<!-- Fin del formulario -->
+
+</body>
+<!-- Fin del contenido visible -->
+
+</html>
+<!-- Fin del documento HTML -->
